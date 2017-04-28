@@ -4,6 +4,7 @@
         - Step size
         - Bar width
         - Dot size
+        - Dot density
 
 - Fixation feedback
     - Currently using an auditory stimulus for training -- do we want visual feedback too?
