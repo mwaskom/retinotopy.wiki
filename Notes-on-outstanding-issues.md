@@ -1,3 +1,14 @@
+- Stimulus parameters
+    - Need to converge on:
+        - Traversal duration
+        - Step size
+        - Bar width
+        - Dot size
+
+- Fixation feedback
+    - Currently using an auditory stimulus for training -- do we want visual feedback too?
+    - Also this should be parameterized so we don't have clicks if we don't want them
+
 - Blank periods?
     - Jon's experience: randomly interspersed blanks were troublesome because the signal in most frontal (+ parietal) voxels was dominated by general task effects and not the spatial position of the bar.
     - But variance explained plummeted when there were no blanks and the pRF fits were poor
