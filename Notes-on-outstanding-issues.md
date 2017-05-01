@@ -1,3 +1,8 @@
+- Covert attention task
+   - Currently exploring out-one-out tasks:
+       - All segments have coherent motion, a pair in one direction and one in the opposite direction
+       - One segment has coherent motion, the others have motion at 0% coherence
+
 - Stimulus parameters
     - Need to converge on:
         - Traversal duration
